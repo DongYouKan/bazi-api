@@ -1,0 +1,18 @@
+{
+  "name": "bazi-api",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @bazi/server",
+    "start": "npm run start -w @bazi/server",
+    "typecheck": "tsc -p packages/bazi-core --noEmit && tsc -p apps/server --noEmit && tsc -p tsconfig.api.json --noEmit"
+  },
+  "devDependencies": {
+    "@vercel/node": "^5.1.0",
+    "typescript": "^5.7.2"
+  }
+}
